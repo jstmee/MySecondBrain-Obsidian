@@ -8,6 +8,7 @@ now for fresh pairs and least pair we will use front part of vector and back of 
 optimal approach what cost operation finding the key takes o(n) maybe use map and also erasing the key we have to maintain the least recent used so linkedlist doubly so map+linkedlist
 we wil maintain as linkedlist for the key and store each keys adrress in the map with its value
 link - https://leetcode.com/problems/lru-cache/submissions/2047273939/
+#Design #LinkedList
 <!--ID: 1782514948504-->
 
 
@@ -21,4 +22,5 @@ unordered_map<int,list<vector<int>>::iterator> mp;
     //it stored the count that list has appeared and in list it has 3 fields key,value and count
 ```
 link - https://leetcode.com/problems/lfu-cache/submissions/2047845405/ 
+#Design #LinkedList
 <!--ID: 1782571475758-->
