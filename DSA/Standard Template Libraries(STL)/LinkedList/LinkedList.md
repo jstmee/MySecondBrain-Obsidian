@@ -14,5 +14,11 @@ link - https://leetcode.com/problems/lru-cache/submissions/2047273939/
 Q: [460. LFU Cache](https://leetcode.com/problems/lfu-cache/)
 A: what does question asked read the question
 what kind of dsa should be used map for key finding eficiently just like lru nad another ordered map for counter.
+```c++
+unordered_map<int,list<vector<int>>::iterator> mp;
+    //this map stores key with adress
+    map<int,list<vector<int>>> freq;
+    //it stored the count that list has appeared and in list it has 3 fields key,value and count
+```
 link - https://leetcode.com/problems/lfu-cache/submissions/2047845405/ 
 <!--ID: 1782571475758-->
