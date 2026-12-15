@@ -1,5 +1,5 @@
 
-https://leetcode.com/problems/maximum-product-subarray/description/
+https://leetcode.com/problems/maximum-product-subarray/description/ 
 ### **Thought process (Brute force → Optimal)**
 
 1. Brute force generates every subarray and calculates its product — O(n²).
