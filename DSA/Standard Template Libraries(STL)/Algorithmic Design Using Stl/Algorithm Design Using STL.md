@@ -7,7 +7,7 @@ more sheet on design https://docs.google.com/spreadsheets/d/1tKUIxkCscKuSY-Q7Mq3
 
 
 
-Q: Design a data structure in form of struct where insert, remove, sum getmax and getdistinct is possible we will getting a number everytime do it own easy hai
+Q Design a data structure in form of struct where insert, remove, sum getmax and getdistinct is possible we will getting a number everytime do it own easy hai
 A: do it own here is code
 ```c++
 struc bag{
@@ -40,9 +40,9 @@ struc bag{
 	}
 }
 ```
-<!--ID: 1780662327885-->
 
-Q: design a structure where we have to insert x  and given k find the sum of top k max elements
+
+Q design a structure where we have to insert x  and given k find the sum of top k max elements
 A: answer we can use multiset here as well multiset and priority queue both have same things need to remember this multiset is much better than all pq functions are present but important for interviews  but tit take some extra time. thats all otherwise multiset
 ```c++
 struct bag{
@@ -67,11 +67,11 @@ struct bag{
 	}
 };
 ```
-<!--ID: 1780748483715-->
 
 
 
-Q:  implement structure where insert, removed, getsum of top k elements is supported efficiently
+
+Q  implement structure where insert, removed, getsum of top k elements is supported efficiently
 A: now we have to support remove in this operation as well for this we need to use 2 structure 
 one for k topk and other is for the other numbers. that is two partition
 as we have to remove from both part so multiset should be used from the both sets and partition doing coz we have to efficiently. use we are maintaining a k size fixed and inserting removing it here and there
@@ -118,10 +118,10 @@ struct bag{
 	}
 };
 ```
-<!--ID: 1780748798231-->
 
 
-Q: design a structure where we can insert a number remove and find the median at any points
+
+Q design a structure where we can insert a number remove and find the median at any points
 relation question but easy one : https://leetcode.com/problems/find-median-from-data-stream/description/ but how can i solve it with priority queue as we don't need remove operation here.
 there is one more question related to this https://atcoder.jp/contests/abc458/tasks/abc458_d
 same as partition into two parts where we we have maintain size we don't knw. think more he has shown the code he has shown write code again in another video 
@@ -222,26 +222,26 @@ struct data_dashboard{
 	}
 };
 ```
-<!--ID: 1780748917808-->
 
 
-Q: [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) solve it using o1 complexity only
+
+Q [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) solve it using o1 complexity only
 A: src solution is vivek video - https://maang.in/playlists/Algorithmic-Design-Ideas-3400?resourceUrl=cs87-cp504-pl3400-rs7938&returnUrl=%5B%22%2Fcourses%2FSTL-in-C-87%3Ftab%3Doverview%22%5D
 method 1 is maintain a list then find the product of last k elements; which is very easy do not need to implement it;
 solve it suing o1 time complexity
 using of product prefix array how will we handle 0 case 
 https://leetcode.com/problems/product-of-the-last-k-numbers/submissions/2046269323/
-<!--ID: 1782431956019-->
 
 
-Q: [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) think which stl should used then implement it first using vector then optimize it.
+
+Q [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) think which stl should used then implement it first using vector then optimize it.
 A: https://leetcode.com/problems/insert-delete-getrandom-o1/submissions/2047955663/
-<!--ID: 1782572438598-->
 
 
-Q: [1146. Snapshot Array](https://leetcode.com/problems/snapshot-array/) think which data structure should be use
+
+Q [1146. Snapshot Array](https://leetcode.com/problems/snapshot-array/) think which data structure should be use
 A: use of vector vector<> as only index will hence it make sense it store changes in the index. for any particular snapshot. 
 https://leetcode.com/problems/snapshot-array/submissions/2048066140/
-<!--ID: 1782579679634-->
+
 
 

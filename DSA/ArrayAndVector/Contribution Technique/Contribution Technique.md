@@ -12,7 +12,7 @@ https://youkn0wwho.academy/topic-list/contribution_technique
 ### problems on contribution thinking reverse
 
 
-Q: Given array find sum of all subarrays
+ Given array find sum of all subarrays
 Link-https://www.geeksforgeeks.org/problems/sum-of-subarrays2229/1 there are two method to solve it first i ending at index i method dp wala and other is contribution technique think in opposite
 A: Method 1 contribution technique note this can also be solved using ending at index i sum of subarray method dp method
 Do not watch algoprep video.
@@ -34,19 +34,19 @@ Egg
 If we at i the then I+1 line left left
 Is total - I+1 total is n+1 lines.
 submission for method 2-
-<!--ID: 1779507707035-->
 
 
-Q: You are given an array Arr of N integers. Calculate the sum of Arri+arr[j]+arrk for all triplets of indices (i,j,k) such that 0<=i<j<k<=n-1. Print final answer mod 1e9+7. n<=1e5
+
+QUES You are given an array Arr of N integers. Calculate the sum of Arri+arr[j]+arrk for all triplets of indices (i,j,k) such that 0<=i<j<k<=n-1. Print final answer mod 1e9+7. n<=1e5
 A: Same as sum of all subarrays do column vise
 How many times each element is coming in all triplet
 So we have.   _  _ _ one we knw one other can be anything else apart from chosen
 we know one element say mid or first now we have to select any two element from the rest of the elements
 So n-1C2 × arr[I] for all elements.
-<!--ID: 1779670288719-->
 
 
-Q: an inversion is define as pair of i,j i< j and arr[i]>arr[j]. Given array of sz n calculate the sum of inversion counts of all possible subarrays. 
+
+Q an inversion is define as pair of i,j i< j and arr[i]>arr[j]. Given array of sz n calculate the sum of inversion counts of all possible subarrays. 
 A: same as previous think of atomic item it is inversion
 We have to do this in n^2 
 Correlated with previous problems
@@ -74,11 +74,11 @@ void solve(){
 	}
 }
 ```
-<!--ID: 1779671705375-->
 
 
 
-Q:  [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) 
+
+Q  [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) 
 A: need to solve using contribution technique many other possible way to solve
 What is atomic item?
 a to z present or not
@@ -185,33 +185,33 @@ long long appealSum(string s) {
         return ans;
     }
 ```
-<!--ID: 1779676463418-->
 
 
-Q: https://atcoder.jp/contests/abc186/tasks/abc186_d
+
+Q https://atcoder.jp/contests/abc186/tasks/abc186_d
 A: sol it is of abs we need to find
 for any fix j we have to find it positive and negative contribution because of absolute.
 if we sort it then we can easily do this
 for fix index j we have  left contribution which will be positive and its right contribution which is negative. Only think what would be left and right
 left would be i x v[i] and right would be (n-i-1) x v[i]
 submission - https://atcoder.jp/contests/abc186/submissions/76114734 
-<!--ID: 1779676923434-->
 
 
 
-Q: [828. Count Unique Characters of All Substrings of a Given String](https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/) 
+
+Q [828. Count Unique Characters of All Substrings of a Given String](https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/) 
 A: use of contribution instead of all substring think in reverse count for all char in how many string it will be unique
 rest solution is implementation based ek particular index ya char left side utna he extend ho paega jab tak voh vapis na ajae similarly for right so overall implementation. For this we will use 2d matrix
 ek particular character kis kis position pe hai uske store karlenge sath me -1 aur n be dalenge start aur end me fir es par traverse karenge answer nikalne ke liye easy.
 source vivek video solution on question link - https://maang.in/problems/Count-Unique-Char-in-Substrings-63
 submission link: https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/submissions/2012115389/
-<!--ID: 1779679464273-->
 
 
-Q: [2063. Vowels of All Substrings](https://leetcode.com/problems/vowels-of-all-substrings/) read the question correctly how it is considering vowels and next time solve it using dp ending at i method
+
+Q [2063. Vowels of All Substrings](https://leetcode.com/problems/vowels-of-all-substrings/) read the question correctly how it is considering vowels and next time solve it using dp ending at i method
 A: think in reverse way contribution technique contribution of all vowels
 read the question what it ask for then count the contribution of each vowels then add all
 my own code - https://leetcode.com/problems/vowels-of-all-substrings/submissions/2011951258/
 we can also solve it using ending at i index method dp method ending which can be reduce to o(1) space easily.
-<!--ID: 1779680726930-->
+
 

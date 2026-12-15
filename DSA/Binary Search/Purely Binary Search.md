@@ -5,18 +5,18 @@ TARGET DECK: DSA::Binary Search::Purely Binary Search
 
 
 
-Q: what is stl for num>=x
+ what is stl for num>=x
 A: lower_bound(arr.begin(),arr.end(),x) it will return iterator if need index substract arr.begin()
-<!--ID: 1779234698678-->
 
 
-Q: what is stl for num>x
+
+ what is stl for num>x
 A: upper_bound(arr.begin(),arr.end(),x)
-<!--ID: 1779234698685-->
 
 
 
-Q: [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) do it own no solution for vivek method what is condition think there is a condition
+
+ [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) do it own no solution for vivek method what is condition think there is a condition
 follow up is this [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) try vivek method remember default ans kya set karna hai in vivek method when all are 0 then answer wont update think two valid condition for 0000111
 try vivek gupta method 
 A: https://leetcode.com/problems/find-peak-element/submissions/2004955259/
@@ -27,12 +27,12 @@ condition arr[mid]>arr[mid+1]
  https://leetcode.com/problems/peak-index-in-a-mountain-array/
  another cases binary search https://leetcode.com/problems/peak-index-in-a-mountain-array/submissions/2007600344/
  #PurelyBinarySearch 
-<!--ID: 1779221769372-->
 
 
 
 
-Q: [Leetcode 33 Search in Rotated Sorted Array I](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) [Leetcode 81 Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) 
+
+Q [Leetcode 33 Search in Rotated Sorted Array I](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) [Leetcode 81 Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) 
 What are two different region jiske basis pe divide ho rha hai 
 1.solve it using normal method without using vivek method
 1.1 solve for what if duplicates are present in it.
@@ -98,12 +98,12 @@ int search(vector<int>& nums, int target) {
     }
 ```
 #PurelyBinarySearch 
-<!--ID: 1778963005722-->
 
 
 
 
-Q: [Leetcode 153 Find minimum in rotated sorted Array I](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) 
+
+Q [Leetcode 153 Find minimum in rotated sorted Array I](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) 
 if you are doing with bs way what would be the default value when it work when it not.
 ?
 A:  arr[mid]<arr[0] 1st
@@ -185,13 +185,13 @@ int findMin(vector<int>& nums) {
     }
 ```
 #PurelyBinarySearch 
-<!--ID: 1778963067608-->
 
 
 
 
 
-Q: Given a sorted array of length n having integers in the range 0,n-2. Every element is present once but only one element is present twice. Find the repeated element. Do in less than O(n).
+
+Q Given a sorted array of length n having integers in the range 0,n-2. Every element is present once but only one element is present twice. Find the repeated element. Do in less than O(n).
 ?
 A: for this use binary search source algocamp bs sanket singh
 now mid
@@ -213,12 +213,12 @@ while(left<=right){
 }
 ```
 #PurelyBinarySearch 
-<!--ID: 1778963067615-->
 
 
 
 
-Q: [540. Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/)
+
+Q [540. Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/)
 ?
 A: using binary search how will i divide the array into two parts do indexing check and figure out.
 src codestorywithmik and striver take u forward
@@ -256,11 +256,11 @@ int singleNonDuplicate(vector<int>& nums) {
     }
 ```
 #PurelyBinarySearch 
-<!--ID: 1778963067622-->
 
 
 
-Q: https://maang.in/problems/Bitonic-Array-107 another link https://www.interviewbit.com/problems/search-in-bitonic-array/  this time solve it using maang link own
+
+Q https://maang.in/problems/Bitonic-Array-107 another link https://www.interviewbit.com/problems/search-in-bitonic-array/  this time solve it using maang link own
 Statement
 Given a bitonic array AA consisting of NN integers and an integer QQ. In each query, you will be given an integer KK, find the positions of KK in AA. Integer KK exists in AA.
 A bitonic array is a sequence with A[1]<A[2]<A[3]…A[k]>A[k+1]>A[k+2]…>A[N]A[1]<A[2]<A[3]…A[k]>A[k+1]>A[k+2]…>A[N] for some 1≤K≤N1≤K≤N.
@@ -352,7 +352,7 @@ int32_t main() {
 }
 ```
 #PurelyBinarySearch
-<!--ID: 1779227011159-->
+
 
 
 

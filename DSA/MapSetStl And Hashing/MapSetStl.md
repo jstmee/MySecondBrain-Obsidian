@@ -21,22 +21,22 @@ https://leetcode.com/problems/stable-subarrays-with-equal-boundary-and-interior-
 
 
 
-Q: [3043. Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) read the problem and answer think
+Q [3043. Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) read the problem and answer think
 A: try bruteforce use of map set stl
 submission: https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/submissions/2009325349/
 #MapSetSTL #UseSTL #OnlySTL 
-<!--ID: 1779389882400-->
 
 
 
 
-Q: [2006. Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/)
+
+Q [2006. Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/)
 A: easy hai you can solve it own
 #MapSTL #UseSTL #OnlySTL  
-<!--ID: 1780217540668-->
 
 
-Q: https://www.codechef.com/problems/DIVSUBS
+
+Q https://www.codechef.com/problems/DIVSUBS
 A: given we have to find subsets and check whether there exist or not yes or not so what if we find any subarray present now according to pigeon hole there should be 1 subarray for the given condition
 The answer is always YES irrespective of the array.  
 Consider the _pref[i]_ = (_A1 + A2 + ... + Ai_) mod _N_. Base conditions _pref[0]_ = 0.  
@@ -49,12 +49,12 @@ similar problems
 [974. Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) 
 [2006. Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/) 
 #PigeonholePrinciple #PrefixSum #MapSetSTL 
-<!--ID: 1782490775241-->
 
 
 
 
-Q: given an array of sz n find no of pairs i j such that i< j and  arri x j=arrj x i
+
+Q given an array of sz n find no of pairs i j such that i< j and  arri x j=arrj x i
 A: src is vivek video link - https://maang.in/playlists/Greedy-Sweepline-Day-1-4961?resourceUrl=pl4961-rs8461&returnUrl=%5B%22%2Fcohorts%2FAZ-Premium-Cohort-13-64%3Ftab%3Dassignments%22%5D
 idea based on fractions one thing to keep in mind fraction can not have denomintor 0 so always try to use gcd reduce the fraction to lowest term which is same for any term
 reduce the given form in arri/i=arrj/j and normal things wont work why because it is in fraction no two faction can be equal it is approx value.
@@ -81,10 +81,10 @@ int main(){
 	cout<<ans<<endl;
 }
 ```
-<!--ID: 1781368370814-->
 
 
-Q: [149. Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/)
+
+Q [149. Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/)
 A: src vivek video - link https://maang.in/playlists/Greedy-Sweepline-Day-1-4961?resourceUrl=pl4961-rs8461&returnUrl=%5B%22%2Fcohorts%2FAZ-Premium-Cohort-13-64%3Ftab%3Dassignments%22%5D
 bruteforce is go every pairs find the line and then check every point who lie on this line
 this is easy have done it own- https://leetcode.com/problems/max-points-on-a-line/submissions/2031980932/
@@ -93,12 +93,12 @@ use of map how store slope count in map now slope is fraction use faction reduce
 make sure to handle negative number in fract in the leetcode version it has given all points are unique how in code https://leetcode.com/problems/max-points-on-a-line/submissions/2044803984/
 how to handle if points are not uniques 2,2 2,2 3,3 3,3 for this answer should be 4 for this see the video again and again to understand it is because we return 0,0 for the same numbers.
 submission of not unique - https://leetcode.com/problems/max-points-on-a-line/submissions/2032005313/
-<!--ID: 1781369999247-->
 
 
-Q: [1865. Finding Pairs With a Certain Sum](https://leetcode.com/problems/finding-pairs-with-a-certain-sum/) just an observation based question
+
+Q [1865. Finding Pairs With a Certain Sum](https://leetcode.com/problems/finding-pairs-with-a-certain-sum/) just an observation based question
 A: submission- https://leetcode.com/problems/finding-pairs-with-a-certain-sum/submissions/2048100848/
-<!--ID: 1782581456148-->
+
 
 
 
