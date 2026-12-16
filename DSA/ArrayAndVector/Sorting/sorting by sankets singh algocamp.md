@@ -202,3 +202,44 @@ now how to count multiple inversion with single comparison??? if sorting there w
 but we cannot sort the full array, use merge sort divide into two parts
 if left half is sorted and right half is also sorted now it is easy
 1 more problem https://leetcode.com/problems/reverse-pairs/description/
+**315. Count of Smaller Numbers After Self**
+Track original indices while merging
+Solve this next
+**2426. Number of Pairs Satisfying Inequality**
+Transform the given mathematical condition
+**327. Count of Range Sum**
+https://leetcode.com/problems/squares-of-a-sorted-array/ this can also be solve using merging two array try later and other method is two pointer based from two end.
+
+
+
+# quicksort
+randomized algorithm
+random index
+then we have to make the in-place array where left of random index is less than that element and right side is greater than that element
+partition algorithm
+```c++
+int partition(arr,l,r,pi){
+	int pivot=arr[pi];//random element
+	//now what we have to do is left of pivote should be less than pivot and right should be greater.
+	swap(arr[r],arr[pi]);//swap to the last element
+	int m=l;
+	for(int i=l;i<=r-1;i++){
+		if(arr[i]<pivot){
+			swap(arr[m],arr[i]);
+			m++;
+		}
+	}
+	swap(arr[m],arr[r]);
+	return m;
+}
+void solve(arr,l,r){
+	if(l>r) return;
+	int pi=gerrandom(r,l);
+	int idx=partition(arr,l,r,pi);
+	solve(arr,l,x-1);
+	solve(arr,x+1,r);
+}
+void quick_sort(arr){
+	solve(arr,0,arr.size()-1);
+}
+```
