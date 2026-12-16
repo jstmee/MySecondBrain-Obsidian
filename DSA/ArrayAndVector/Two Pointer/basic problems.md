@@ -1,6 +1,31 @@
 
 TARGET DECK: DSA::Two Pointers
 
+
+Q: # [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+A: Key observation:
+- Instead of moving zeroes right, move non-zero elements left.
+- Preserve the relative order of non-zero elements.
+**Thought process:**
+- One pointer to explore the array.
+- Another pointer to track the next available position for a non-zero element.
+- Whenever a non-zero element is found, swap and advance the second pointer.
+**Where I struggled:**
+- Couldn't connect the observation to the two-pointer approach.
+**Reusable pattern:**
+- In-place filtering + preserving relative order = consider read and write pointers.
+<!--ID: 1797434533495-->
+
+Q: # [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
+A: think what to do left me unique honge kuch fir right me non unique mix
+take mid situation how to proceed and code it.
+
+
+
+---------------------------------------------------------
+
+
+
 Q [2540. Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) 
 solve it first using bruteforce,
 then using hashset
