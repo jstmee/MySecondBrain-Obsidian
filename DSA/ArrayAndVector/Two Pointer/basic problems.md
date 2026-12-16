@@ -22,6 +22,17 @@ A: think what to do left me unique honge kuch fir right me non unique mix
 take mid situation how to proceed and code it.
 <!--ID: 1797440939641-->
 
+Q: https://takeuforward.org/practice/dsa/union-of-two-sorted-arrays
+A: think in two pointer merging of two sorted array beware of duplicates
+code link- [link](https://takeuforward.org/practice/dsa/union-of-two-sorted-arrays?source=planly&plan=fastest-sde&task=43235923&mode=revision&subject=array&tab=submissions&solution=optimal)
+<!--ID: 1797443489429-->
+
+Q: https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays
+A: think of two pointers
+<!--ID: 1797444143212-->
+
+
+
 
 
 
@@ -31,7 +42,7 @@ take mid situation how to proceed and code it.
 
 Q [2540. Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) 
 solve it first using bruteforce,
-then using hashset
+then using hash set
 using binary search
 using most optimize two pointer
 A: simple code u can do
