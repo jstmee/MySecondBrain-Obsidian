@@ -2,7 +2,6 @@
 TARGET DECK: DSA::Binary Search::Purely Binary Search
 
 
-Fff
 
 
  what is stl for num>=x

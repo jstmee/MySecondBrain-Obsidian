@@ -31,6 +31,11 @@ Q: https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays
 A: think of two pointers
 <!--ID: 1797444143212-->
 
+Q: [15. 3Sum](https://leetcode.com/problems/3sum/)  [18. 4Sum](https://leetcode.com/problems/4sum/) 
+A: method 1 bruteforce
+method 2 optimize
+method 3 optimal use of two pointer
+
 
 
 
