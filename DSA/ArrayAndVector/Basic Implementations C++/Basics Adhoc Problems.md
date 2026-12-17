@@ -15,6 +15,12 @@ Q:  [189. Rotate Array](https://leetcode.com/problems/rotate-array/)
 A: easy hai
 <!--ID: 1797434533526-->
 
+Q: [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) , [119. Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) , https://takeuforward.org/practice/dsa/pascals-triangle-i 
+A: remember pascal triangle r,c is equal n-1cr-1
+to print the rth row use previous result find pattern
+<!--ID: 1797529884272-->
+
+
 
 
 ------------------------------------------------

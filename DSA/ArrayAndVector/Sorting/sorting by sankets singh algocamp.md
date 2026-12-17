@@ -209,6 +209,7 @@ Solve this next
 Transform the given mathematical condition
 **327. Count of Range Sum**
 https://leetcode.com/problems/squares-of-a-sorted-array/ this can also be solve using merging two array try later and other method is two pointer based from two end.
+https://www.geeksforgeeks.org/problems/move-all-negative-elements-to-end1813/1
 
 
 
