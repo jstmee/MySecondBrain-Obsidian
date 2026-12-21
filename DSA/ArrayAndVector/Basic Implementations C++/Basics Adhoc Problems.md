@@ -20,6 +20,15 @@ A: remember pascal triangle r,c is equal n-1cr-1
 to print the rth row use previous result find pattern
 <!--ID: 1797529884272-->
 
+Q:  [31. Next Permutation](https://leetcode.com/problems/next-permutation/)
+A: - Need the **smallest permutation greater than the current one**.
+- Change elements as far right as possible to minimize the increase.
+- A non-increasing suffix is already its largest possible arrangement.
+- Find the pivot from the right where `nums[i] < nums[i+1]`.
+- Increase the pivot by the smallest possible amount: traverse from the right and swap with the first element greater than the pivot.
+- Minimize the remaining suffix. Since it is already non-increasing, simply reverse it.
+- If no pivot exists, reverse the entire array.
+<!--ID: 1797784024252-->
 
 
 

@@ -2,7 +2,7 @@
 TARGET DECK: DSA::Two Pointers
 
 
-Q: # [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+Q:  [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
 A: Key observation:
 - Instead of moving zeroes right, move non-zero elements left.
 - Preserve the relative order of non-zero elements.
@@ -17,7 +17,7 @@ A: Key observation:
 <!--ID: 1797434533495-->
 
 
-Q: # [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
+Q:  [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
 A: think what to do left me unique honge kuch fir right me non unique mix
 take mid situation how to proceed and code it.
 <!--ID: 1797440939641-->
@@ -35,6 +35,15 @@ Q: [15. 3Sum](https://leetcode.com/problems/3sum/)  [18. 4Sum](https://leetcode.
 A: method 1 bruteforce
 method 2 optimize
 method 3 optimal use of two pointer
+<!--ID: 1797773568640-->
+
+Q: [75. Sort Colors](https://leetcode.com/problems/sort-colors/)
+A: use of pointers u knw but how to implement it
+think of unprocessed and correct order
+like 000000 1111 (unprocessed) 222222
+initially all the elements are unprocessed let them as j to k
+j=0 and k=n-1;
+<!--ID: 1797774354680-->
 
 
 

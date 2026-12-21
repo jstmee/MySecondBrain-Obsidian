@@ -125,6 +125,7 @@ in-place algo and stability yes
 
 # merge sort
 quest merge two sorted array
+ [912. Sort an Array](https://leetcode.com/problems/sort-an-array/)
 method1 bruteforce create array put all element of arr1 then arr2 then sort the new
 method 2
 ```c++
@@ -195,18 +196,29 @@ imp properties of merge sort
 is it stable?? yes it is stable can be unstable if does not include = sign when merging imp
 is it in-place ?? no
 problem on this merge sort https://codeforces.com/problemset/problem/1324/D
-another problem is count inversion
-https://takeuforward.org/practice/dsa/count-inversions
+
+
+Q:  [493. Reverse Pairs](https://leetcode.com/problems/reverse-pairs/)
+A: upon bruteforce now if i am at index i what i need to the find the elements which are less than based on condition
+now we something which gives us sorted element, preserved the knowledge which elemnt appears before or after and allow us to count pair effectively. So divide and conquer
+#mergesort
+<!--ID: 1797803949561-->
+
+Q: https://takeuforward.org/practice/dsa/count-inversions [315. Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/)
+A: same as reverse pair way of thinking
 in the bruteforce we do comparison for every pair
 now how to count multiple inversion with single comparison??? if sorting there we can do
 but we cannot sort the full array, use merge sort divide into two parts
 if left half is sorted and right half is also sorted now it is easy
-1 more problem https://leetcode.com/problems/reverse-pairs/description/
-**315. Count of Smaller Numbers After Self**
-Track original indices while merging
-Solve this next
-**2426. Number of Pairs Satisfying Inequality**
-Transform the given mathematical condition
+<!--ID: 1797804459636-->
+
+Q: [2426. Number of Pairs Satisfying Inequality](https://leetcode.com/problems/number-of-pairs-satisfying-inequality/)
+A: use of merging
+<!--ID: 1797804984144-->
+
+
+
+
 **327. Count of Range Sum**
 https://leetcode.com/problems/squares-of-a-sorted-array/ this can also be solve using merging two array try later and other method is two pointer based from two end.
 https://www.geeksforgeeks.org/problems/move-all-negative-elements-to-end1813/1
