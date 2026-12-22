@@ -45,6 +45,16 @@ initially all the elements are unprocessed let them as j to k
 j=0 and k=n-1;
 <!--ID: 1797774354680-->
 
+Q: [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
+A: method 1 user merging of two array using another array
+method 2 first transfer the the element which should not be in nums2 to nums2 then sort both of them it is simply copy the nums2 ele in place of 0 and then sort.
+method 3 use of three pointer.
+we have to put elements in place of 0 right when everything is place it will be in sorted order
+how can we place elements in 0 from last or from mid, so first find the largest element and put in the last index and do it again and again.
+<!--ID: 1797897361465-->
+
+
+
 
 
 
