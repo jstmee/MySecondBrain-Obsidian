@@ -6,4 +6,8 @@ A: solve using top down left right then repeat thing
 also try to solve it using recursion
 <!--ID: 1797528257643-->
 
+Q: [796. Rotate String](https://leetcode.com/problems/rotate-string/)
+A: first do the bruteforce
+then double the string and find the string using find function
+
 
