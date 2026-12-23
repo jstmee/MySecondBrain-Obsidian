@@ -1,4 +1,11 @@
-TARGET DECK: DSA::Hashing
+TARGET DECK: DSA::Array::Hashing
+
+
+Q:  [205. Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/)
+A: use of hashing
+we have to map a character with new character think of cases if a maps to b then b also maps to a vice versa. So we have to use two map.
+<!--ID: 1798053622055-->
+
 
 
 Q: [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)

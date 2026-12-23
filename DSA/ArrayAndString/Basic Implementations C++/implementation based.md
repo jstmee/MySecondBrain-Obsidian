@@ -7,7 +7,9 @@ also try to solve it using recursion
 <!--ID: 1797528257643-->
 
 Q: [796. Rotate String](https://leetcode.com/problems/rotate-string/)
-A: first do the bruteforce
+A: first do the bruteforce need to remember s.substring(i) substring from i to ending idx
 then double the string and find the string using find function
+<!--ID: 1798046211155-->
+
 
 
