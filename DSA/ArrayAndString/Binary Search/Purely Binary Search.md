@@ -1,18 +1,17 @@
 
-TARGET DECK: DSA::Binary Search::Purely Binary Search
+TARGET DECK: DSA::Array::Binary Search::Purely Binary Search
 
 
 
 
- what is stl for num>=x
+Q: what is stl for num>=x 
 A: lower_bound(arr.begin(),arr.end(),x) it will return iterator if need index substract arr.begin()
+<!--ID: 1798063076507-->
 
 
-
- what is stl for num>x
+Q: what is stl for num>x
 A: upper_bound(arr.begin(),arr.end(),x)
-
-
+<!--ID: 1798063076526-->
 
 
  [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) do it own no solution for vivek method what is condition think there is a condition

@@ -11,5 +11,10 @@ A: first do the bruteforce need to remember s.substring(i) substring from i to e
 then double the string and find the string using find function
 <!--ID: 1798046211155-->
 
+Q: [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)
+A: just do what problem says then optimize it
+<!--ID: 1798055130534-->
+
+
 
 

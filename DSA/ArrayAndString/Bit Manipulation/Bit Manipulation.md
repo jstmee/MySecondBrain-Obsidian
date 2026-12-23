@@ -2,7 +2,7 @@
 TARGET DECK: DSA::Array::Bit Manipulation
 
 
-Q: https://takeuforward.org/practice/dsa/find-the-repeating-and-missing-number
+Q: https://takeuforward.org/practice/dsa/find-the-repeating-and-missing-number  [260. Single Number III](https://leetcode.com/problems/single-number-iii/)
 A: method1 bruteforce is easy no need to do it
 method 2 is xor spliting
 how to think, first for xor try to eliminate all other numbers, if we xor nums element and xor 1ton we get A ^ B, now to find the individual element as the A and B are different numbers so there will be one set bit they different now we have to seperate them somehow and use xor.
