@@ -2,6 +2,23 @@
 TARGET DECK: DSA::Array::Binary Search::Purely Binary Search
 
 
+resources - https://maang.in/courses/Binary-Search-85?tab=overview
+main first video notes
+binary serach
+recoginize
+then solve
+how to recognize bs
+1.sorted possible
+2.minimize some optimal value(maxima)
+3.maximize some optimal value(minima)
+4.counting problem are not bs generally optimization are
+5.and high contraints
+
+```c++
+//code general for binary search
+//in bs remember we are coding such that our search space will be strictly reducing in nature evertime
+```
+
 
 
 Q: what is stl for num>=x 
@@ -12,6 +29,18 @@ A: lower_bound(arr.begin(),arr.end(),x) it will return iterator if need index su
 Q: what is stl for num>x
 A: upper_bound(arr.begin(),arr.end(),x)
 <!--ID: 1798063076526-->
+
+Q: https://takeuforward.org/practice/dsa/floor-and-ceil-in-sorted-array
+A: solve it using vivek method 
+<!--ID: 1798140341048-->
+
+
+Q [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) [Leetcode 81 Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) 
+A: method 1 - first solve it suing general method first find the min element index using vivek or any different method then do bs on left part and then right part link using vivek check method - https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2224229568/
+method 2 - solve it using sanket method and takeuforward method directly finding the index of target element
+then follow up of what if duplicate elements are present
+
+
 
 
  [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) do it own no solution for vivek method what is condition think there is a condition
@@ -60,7 +89,7 @@ the two parts are one sorted part and other is unsorted use the sorted part to d
 now do the coding own if not see the code
 link:https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2004215704/
 another https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2006777370/ for skipping duplicates
-we can also solve it by first find the min element then do binary searach on left part and right part
+we can also solve it by first find the min element then do binary search on left part and right part
 code
 ```c++
 int search(vector<int>& nums, int target) {
