@@ -39,10 +39,19 @@ method 3 optimal use of two pointer
 
 Q: [75. Sort Colors](https://leetcode.com/problems/sort-colors/)
 A: use of pointers u knw but how to implement it
-think of unprocessed and correct order
+think of unprocessed and correct order gpt link https://chatgpt.com/share/6b2d6482-8c2c-83ee-9764-406fda4ccbe3
+lets unprocess region be from k to l then intialize and check for 0000 1111 unprocesses and 222
+check are they satisfying or not
 like 000000 1111 (unprocessed) 222222
-initially all the elements are unprocessed let them as j to k
-j=0 and k=n-1;
+```c++
+[0, i-1]    // Zeros
+[i, k-1]    // Ones
+[k, l]      // Unprocessed
+[l+1, n-1]  // Twos
+here try to substitiute the value 0
+we get valid will be 0 to n-1
+so we get i=0,k=0 and l=n-1
+```
 <!--ID: 1797774354680-->
 
 Q: [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
