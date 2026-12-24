@@ -35,218 +35,33 @@ A: solve it using vivek method
 <!--ID: 1798140341048-->
 
 
-Q [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) [Leetcode 81 Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) 
-A: method 1 - first solve it suing general method first find the min element index using vivek or any different method then do bs on left part and then right part link using vivek check method - https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2224229568/
-method 2 - solve it using sanket method and takeuforward method directly finding the index of target element
+
+Q: [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) [Leetcode 81 Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) 
+A: method 1 - first solve it using general method first find the min element index using vivek or any different method then do bs on left part and then right part link using vivek check method - https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2224229568/
+method 2 - solve it using sanket method directly finding the index of target element
+here we are diving the space on basis of in which region it is upper or lower part then find the element in sorted region this is best link for the vid- [vid](https://www.youtube.com/watch?v=rkHV8y0V_Yc) 
+link- https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2224236077/
 then follow up of what if duplicate elements are present
+need to remember if mid == left and right == mid then shrink the space
+link - https://leetcode.com/problems/search-in-rotated-sorted-array-ii/submissions/2224238024/ 
+<!--ID: 1798148229693-->
 
 
 
 
- [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) do it own no solution for vivek method what is condition think there is a condition
-follow up is this [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) try vivek method remember default ans kya set karna hai in vivek method when all are 0 then answer wont update think two valid condition for 0000111
-try vivek gupta method 
-A: https://leetcode.com/problems/find-peak-element/submissions/2004955259/
-https://leetcode.com/problems/find-peak-element/submissions/2007659889/
-how to divide and how to handle it think do it own
-vivek gupta kind of solution
-condition arr[mid]>arr[mid+1]
- https://leetcode.com/problems/peak-index-in-a-mountain-array/
- another cases binary search https://leetcode.com/problems/peak-index-in-a-mountain-array/submissions/2007600344/
- #PurelyBinarySearch 
-
-
-
-
-
-Q [Leetcode 33 Search in Rotated Sorted Array I](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) [Leetcode 81 Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) 
-What are two different region jiske basis pe divide ho rha hai 
-1.solve it using normal method without using vivek method
-1.1 solve for what if duplicates are present in it.
-2.solve it using vivek method first find min indx the do bs on left and right sorted part
-?
-A: [Leetcode 81 Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) 
-source [takeuforward](https://www.youtube.com/watch?v=w2G2W8l__pc&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=6)
-link for the codes are 1 - https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2036647569/
-link for 2 is https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2036678684/
-why without duplicate code not work
-failed test case 3 1 2 3 3 3 3 3 3
-here mid, left and right all equal hence it needed to shrink by one on both side.
-just need to discard write a condition if mid left and right are equal then right++ and left++
-how to proceed the original problem
-it will work for maybe duplicate problem.
-source: sanket singh yt video algocamp [link](https://www.youtube.com/watch?v=rkHV8y0V_Yc)
-bruteforce simple linear search easy
-how to optimize from o(n) next is logn so binary search
-now how to proceed
-think how to divide the search space into parts such that both are different based on some property
-draw graph
-it has two parts
-left sorted and right sorted parts
-agar mid calculate karenge then
-mid can be in two parts either left sorted or right sorted part
-the two parts are one sorted part and other is unsorted use the sorted part to discard one half check the given element konse part me hoga
-now do the coding own if not see the code
-link:https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2004215704/
-another https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2006777370/ for skipping duplicates
-we can also solve it by first find the min element then do binary search on left part and right part
-code
-```c++
-int search(vector<int>& nums, int target) {
-        int n=nums.size();
-        int left=0;
-        int right=n-1;
-        while(left<=right){
-            int mid=(right+left)/2;
-            if(nums[mid]==target) return mid;
-            //now check which part it is lies mid in upper or lower curve
-            if(nums[mid]>=nums[left]){
-                //we are in upper part
-                //left part is always sorted so use it
-                if(target>=nums[left] and target < nums[mid]){
-                    right=mid-1;
-                }
-                else{
-                    left=mid+1;
-                }
-            }
-            else{
-                //we are in lower part
-                //right part is sorted so use it
-                if(target<=nums[right] and target > nums[mid]){
-                    left=mid+1;
-                }
-                else{
-                    right=mid-1;
-                }
-            }
-        }
-        return -1;
-    }
-```
-#PurelyBinarySearch 
-
-
-
-
-
-Q [Leetcode 153 Find minimum in rotated sorted Array I](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) 
-if you are doing with bs way what would be the default value when it work when it not.
-?
-A:  arr[mid]<arr[0] 1st
-arr[mid]<=arr[n-1] 2nd
-follow up problem
-[Leetcode 154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/)
+Q:  [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) follow up  [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) 
 one more follow-up
 https://takeuforward.org/plus/dsa/problems/find-out-how-many-times-the-array-is-rotated
-easy hai same as previous parts 
-for optimal
-mid can be in two part upper half or lower half
-if upper half min will be right
-else left
-now how to find the min element
-now code by vivek gupta best one to remember what should be default
-```c++
-bool check(int mid,vector<int>& nums){
-        return nums[mid]<nums[0];
-    }
-    int findMin(vector<int>& nums) {
-        int n=nums.size();
-        int left=0,right=n-1;
-        int ans=0;
-        while(left<=right){
-            int mid=right+(left-right)/2;
-            if(check(mid,nums)){
-                ans=mid;
-                right=mid-1;
-            }
-            else{
-                left=mid+1;
-            }
-        }
-        return nums[ans];
-    }
-```
-code by striver take u forward
-```c++
-int findMin(vector<int>& nums) {
-        int n=nums.size();
-        int left=0;
-        int right=n-1;
-        int ans=INT_MAX;
-        while(left<=right){
-            int mid=(left+right)/2;
-            if(nums[mid]>=nums[left]){
-                ans=min(ans,nums[left]);
-                left=mid+1;
-            }
-            else{
-                ans=min(ans,nums[mid]);
-                right=mid-1;
-            }
-        }
-        return ans;
-    }
-```
-code by sanket singh discarded not feels good hard implementation.
-```c++
-int findMin(vector<int>& nums) {
-        int n=nums.size();
-        int left=0;
-        int right=n-1;
-        while(left<=right){
-            int mid=(left+right)/2;
-            if(nums[left]<=nums[right]) return nums[left];
-            if(mid+1<=n-1 and nums[mid+1]<nums[mid]){
-                return nums[mid+1];
-            }
-            if(mid-1>=0 and nums[mid-1]>nums[mid]) return nums[mid];
-            if(nums[mid]>nums[left]){
-                left=mid+1;
-            }
-            else{
-                right=mid-1;
-            }
-        }
-        return -1;
-    }
-```
-#PurelyBinarySearch 
+only need to solve how many times the array is rotated then duplicate one 
+A: method 1 solve it using vivek method easy hai
+link submission - https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/2224242027/
+method 2 take u forward 
+link submission- https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/2224243786/ only these two method are good
+follow up one duplicate - https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/submissions/2224245213/ same as target in rotated sorted but think it will failed in one test case see submission if not fig out
+<!--ID: 1798148229714-->
 
 
-
-
-
-
-Q Given a sorted array of length n having integers in the range 0,n-2. Every element is present once but only one element is present twice. Find the repeated element. Do in less than O(n).
-?
-A: for this use binary search source algocamp bs sanket singh
-now mid
-arr[mid] = = mid-1 if this is true means
-answer is left or arr[mid] is answer check a test case why.
-gfg article link https://www.geeksforgeeks.org/dsa/find-repeating-element-sorted-array-size-n/
-```c++
-while(left<=right){
-      int mid=(left+right)/2;
-      if(arr[mid]==mid-1){
-           if(arr[mid]==arr[mid-1]){
-              ans=arr[mid];
-           }
-           right=mid-1;
-      }
-      else{
-           left=mid+1;
-      }
-}
-```
-#PurelyBinarySearch 
-
-
-
-
-
-Q [540. Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/)
-?
+Q: [540. Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) 
 A: using binary search how will i divide the array into two parts do indexing check and figure out.
 src codestorywithmik and striver take u forward
 two codes possible but striver i like it
@@ -282,7 +97,83 @@ int singleNonDuplicate(vector<int>& nums) {
         return -1;
     }
 ```
+method 2 is using vivek method link for chatgpt https://chatgpt.com/share/6b2d95f8-a884-83ee-b866-d026b92b7e9c
+```c++
+class Solution {
+public:
+    bool check(vector<int>& arr, int mid){
+        int idx = 2 * mid;
+        if(idx == arr.size()-1) return true;
+        return arr[idx] != arr[idx+1];
+    }
+    int singleNonDuplicate(vector<int>& arr){
+        int n = arr.size();
+        int left = 0, right = n/2;
+        int ans = -1;
+        while(left <= right){
+            int mid = (left + right)/2;
+            if(check(arr, mid)){
+                ans = mid;
+                right = mid-1;
+            }
+            else{
+                left = mid+1;
+            }
+        }
+        return arr[2*ans];
+    }
+};
+```
+#PurelyBinarySearch  
+<!--ID: 1798149050792-->
+
+
+
+
+ [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) do it own no solution for vivek method what is condition think there is a condition
+follow up is this [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) try vivek method remember default ans kya set karna hai in vivek method when all are 0 then answer wont update think two valid condition for 0000111
+try vivek gupta method 
+A: https://leetcode.com/problems/find-peak-element/submissions/2004955259/
+https://leetcode.com/problems/find-peak-element/submissions/2007659889/
+how to divide and how to handle it think do it own
+vivek gupta kind of solution
+condition arr[mid]>arr[mid+1]
+ https://leetcode.com/problems/peak-index-in-a-mountain-array/
+ another cases binary search https://leetcode.com/problems/peak-index-in-a-mountain-array/submissions/2007600344/
+ #PurelyBinarySearch 
+
+
+
+
+
+Q Given a sorted array of length n having integers in the range 0,n-2. Every element is present once but only one element is present twice. Find the repeated element. Do in less than O(n).
+?
+A: for this use binary search source algocamp bs sanket singh
+now mid
+arr[mid] = = mid-1 if this is true means
+answer is left or arr[mid] is answer check a test case why.
+gfg article link https://www.geeksforgeeks.org/dsa/find-repeating-element-sorted-array-size-n/
+```c++
+while(left<=right){
+      int mid=(left+right)/2;
+      if(arr[mid]==mid-1){
+           if(arr[mid]==arr[mid-1]){
+              ans=arr[mid];
+           }
+           right=mid-1;
+      }
+      else{
+           left=mid+1;
+      }
+}
+```
 #PurelyBinarySearch 
+
+
+
+
+
+
 
 
 
